@@ -1,0 +1,101 @@
+location,brand,comment,model,vin,year,color,price,has_epts,status_postavki,Бронь,Менеджер,Покупатель,Договор,Аванс,Финальная оплата,Крайний срок поставки по ДКП,Дата отгрузки,engine_value,engine_type,transmission
+Благовещенск,FORD BRONCO,"2. 3 л., АКПП, бензин",JX2031PA6,LJXDJ3DB5RTP33864,2024-01-01,черный,9850000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD FOREST,"2. 3 л., МКПП, дизель",,LJXED3F10RTP35727,2024-01-01,серый,4750000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,mkpp
+Благовещенск,FORD FOREST,"2. 3 л., МКПП, дизель",,LJXED3F14RTP35729,2024-01-01,серый,4680000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,mkpp
+Хейхе,FORD FOREST,"2. 3 л., МКПП, дизель",,LJXEDEF14RTP48674,2024-01-01,белый,0.0,False,В пути,False,,,,,,,,2.3 л.,diesel,mkpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F10RTP38972,2024-01-01,коричневый,5170000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F1XRTP38977,2024-01-01,синий,5170000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F11RTP38978,2024-01-01,синий,5225000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F18RTP38976,2024-01-01,серый,5170000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Хабаровск,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F1XRTP38980,2024-01-01,черный,5170000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Санкт-Петербург,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F18RTP48374,2024-01-01,черный,5305000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Москва,FORD FOREST,"2. 3 л., АКПП, бензин",JX1037PSFAA6,LJXED3F12RTP48662,2024-01-01,черный,5370000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, дизель",JX1037TSFAA6,LJXEDEF15RTP53432,2024-01-01,серый,5315000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, дизель",JX1037TSFAA6,LJXEDEF17RTP52962,2024-01-01,серый,5250000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Хейхе,FORD FOREST,"2. 3 л., АКПП, дизель",JX1037TSFAA6,LJXEDEF17RTP53450,2024-01-01,черный,0.0,False,В пути,False,,,,,,,,2.3 л.,diesel,akpp
+Благовещенск,FORD FOREST,"2. 3 л., АКПП, дизель",JX1037TSFAA6,LJXEDEF12RTP52982,2024-01-01,черный,5250000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Москва,FORD FOREST,"2. 3 л., АКПП, дизель",JX1037TSFAA6,LJXEDEF16RTP34050,2024-01-01,черный,5470000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Москва,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F10RTP39121,2024-01-01,черный,5870000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Санкт-Петербург,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F19RTP46357,2024-01-01,черный,5650000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Хабаровск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F19RTP46360,2024-01-01,черный,5600000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F1XRTP12931,2024-01-01,черный,5685000.0,False,В наличии,True,,Каркаде,17645/2025 от 03.04,,"5 500 000,00",,,2.3 л.,benzin,akpp
+Хабаровск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F18RTP50223,2024-01-01,черный,5775000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F13RTP39663,2024-01-01,черный,5685000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F19RTP50215,2024-01-01,черный,5775000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F13RTP50226,2024-01-01,черный,5775000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F19RTP50229,2024-01-01,черный,5775000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F16RTP51595,2024-01-01,белый,0.0,False,В пути,False,,,,,,,,2.3 л.,benzin,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F11RTP52671,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.3 л.,benzin,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F10RTP53018,2024-01-01,черный,0.0,False,В пути,False,,,,,,,,2.3 л.,benzin,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F16RTP53234,2024-01-01,черный,0.0,False,В пути,False,,,,,,,,2.3 л.,benzin,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, бензин",JX1037PSFBA6,LJXED3F15RTP07782,2024-01-01,белый,0.0,False,В пути,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD TRACE,"2. 3 л., АКПП, дизель",JX1037TSFBA6,LJXEDEF12RTP51847,2024-01-01,черный,5500000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Хейхе,FORD TRACE,"2. 3 л., АКПП, дизель",JX1037TSFBA6,LJXEDEF15RTP57867,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.3 л.,diesel,akpp
+Благовещенск,FORD WILDTRAK,"2. 3 л., АКПП, дизель",JX1037TSFDA6,LJXEDEF13RTP12071,2024-01-01,белый,6950000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Благовещенск,FORD WILDTRAK,"2. 3 л., АКПП, дизель",JX1037TSFDA6,LJXEDEF19RTP10468,2024-01-01,оранжевый,6950000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Хейхе,FORD WILDTRAK,"2. 3 л., АКПП, дизель",JX1037TSFDA6,LJXEDEF10RTP08026,2024-01-01,оранжевый,0.0,False,В пути,False,,,,,,,,2.3 л.,diesel,akpp
+Санкт-Петербург,FORD WILDTRAK,"2. 3 л., АКПП, бензин",JX1037PSFEA6,LJXED3F14RTP07210        ,2024-01-01,оранжевый,6700000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Хабаровск,FORD WILDTRAK,"2. 3 л., АКПП, бензин",JX1037PSFEA6,LJXED3F18PTP46735,2024-01-01,оранжевый,6500000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FORD WILDTRAK,"2. 3 л., АКПП, бензин",JX1037PSFEA6,LJXED3F12RTP50184,2024-01-01,серый,6600000.0,False,В наличии,False,,,,,,,,2.3 л.,benzin,akpp
+Благовещенск,FOTON Tunland G7,"2. 3 л., АКПП, дизель",G2F01A-N006,LVAV2MAB7RU008780,2024-01-01,белый,3390000.0,False,В наличии,False,,,,,,,,2.3 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE10RH016463,2024-01-01,белый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE12RH016464,2024-01-01,белый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Санкт-Петербург,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE16RH015639,2024-01-01,серый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Москва,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE12RH015640,2024-01-01,серый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Хабаровск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE17RH009736,2024-01-01,белый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE12RH011426,2024-01-01,белый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE19RH016025,2024-01-01,серый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Хабаровск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE10RH016026,2024-01-01,серый,4550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE11RH018366,2024-01-01,синий,5550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE14RH018376,2024-01-01,серый,5550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE18RH018381,2024-01-01,черный,5550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE1XRH018575,2024-01-01,белый,5550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU D-MAX,"1.9 л., АКПП, дизель",JXW1031CSGL,LETEDEE14RH018555,2024-01-01,оранжевый,5550000.0,False,В наличии,False,,,,,,,,1.9 л.,diesel,akpp
+Благовещенск,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDG17RH002051,2024-01-01,белый,4300000.0,False,В наличии,False,,,,,,,,2.5 л.,diesel,akpp
+Благовещенск,ISUZU Lingtua,"2.5 л., АКПП, дизель",JXW1031CSGQ,LETEDDE12RH014563,2024-01-01,серый,4300000.0,False,В наличии,False,,,,,,,,2.5 л.,diesel,akpp
+Благовещенск,ISUZU Lingtua,"2.5 л., АКПП, дизель",JXW1031CSGQ,LETEDDE10RH014562,2024-01-01,серый,4300000.0,False,В наличии,False,Паша Б,Спицын,15/042025,,"4 500 000,00",,,2.5 л.,diesel,akpp
+Хейхе,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDGIXRH016929,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.5 л.,diesel,akpp
+Хейхе,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDG15RH017566,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.5 л.,diesel,akpp
+Хейхе,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDG13RH017565,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.5 л.,diesel,akpp
+Хейхе,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDG16RH016927,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.5 л.,diesel,akpp
+Хейхе,ISUZU Lingtua,"2.5 л., АКПП, дизель LONG",JXW1031CSGQ,LETEDDG11RH017564,2024-01-01,серый,0.0,False,В пути,False,,,,,,,,2.5 л.,diesel,akpp
+Благовещенск,ISUZU T-30,"3.0 л., АКПП, дизель",QL1030CTGR,LWLTHCTD8RL012545,2024-01-01,черный,4300000.0,False,В наличии,False,,,,,,,,3.0 л.,diesel,akpp
+Благовещенск,ISUZU T-30,"3.0 л., АКПП, дизель",QL1030CTGR,LWLTHCTD5RL011871,2024-01-01,серебро,4300000.0,False,В наличии,False,,,,,,,,3.0 л.,diesel,akpp
+Благовещенск,ISUZU T-30,"3.0 л., АКПП, дизель",QL1030CTGR,LWLTHCTD8RL011654,2024-01-01,белый,4300000.0,False,В наличии,False,,,,,,,,3.0 л.,diesel,akpp
+Благовещенск,ISUZU T-30,"3.0 л., АКПП, дизель",QL1030CTGR,LWLTHCTDXRL012837,2024-01-01,черный,4300000.0,False,В наличии,True,,Лизинговое агенство,1951кп,,"5 250 000,00",,,3.0 л.,diesel,akpp
+Москва,Mercedes Actros,,BJ4266Y6DHL-A1,LRDS7PEB7NG001142,2024-01-01,белый,13600000.0,False,В наличии,False,,,,,,,,,,
+Москва,Mercedes Actros,,BJ4266Y6DHL-A1,LRDS7PEB9NG001143,2024-01-01,белый,13600000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,HINO,,,LYC2CK712N0000557,2024-01-01,белый,10500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEB4PG003808,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEB6PG003809,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEB2PG003810,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEB4PG003811,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEB6PG003812,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes Actros,,BJ4266Y6DHL-A2,LRDS6PEBXPG003814,2024-01-01,белый,11500000.0,False,В наличии,False,,,,,,,,,,
+,Mercedes Actros,,BJ4266Y6DHL-A1,LRDS7PEB3PG003182,2024-01-01,белый,13500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,SCANIA,,G450,YS2G4X23XR5729610,2024-01-01,белый,17200000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,FOTON AUMAN,,,LVBS6PEB4PR022713,2024-01-01,белый,8500000.0,False,В наличии,False,,,,,,,,,,
+Санкт-Петербург,FORD TRANZIT,3 места,JX5043XXYTFM-M6,LJXCMDFCXRT090393,2024-01-01,белый,5000000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,FORD TRANZIT,3 места,JX5043XXYTFM-M6,LJXCMDFC1RT090394,2024-01-01,белый,5000000.0,False,В наличии,False,,,,,,,,,,
+Хабаровск,FORD TRANZIT,3 места,JX5043XXYTFM-M6,LJXCMDFC5RT090396,2024-01-01,белый,5000000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes BENZ,,FA6541B,LB1WG3E13R8229018,2024-01-01,черный,13950000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes BENZ,,C260L,LE4AG4CB6RL451105,2024-01-01,белый,7200000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,Mercedes BENZ,,GLS 450 ,4JGFF5KE4RB228255,2024-01-01,черный,21500000.0,False, в наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMG4RL052396,2024-01-01,зеленый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMG8RL052398,2024-01-01,зеленый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMGXRL052399,2024-01-01,зеленый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMG7RL053509,2024-01-01,желтый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMG0RL053514,2024-01-01,желтый,6300000.0,False,В наличии,False,,,,,,,,,,
+Хабаровск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMGXRL053519,2024-01-01,желтый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,30 м,QL5073UGK6HB,LWLDAFMG6RL053520,2024-01-01,желтый,6300000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,"КМУ 5 т. кузов 7,5 м",QL1110TZCQZMA        ,LWLYUAJK2RL004089,2024-01-01,белый,8400000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,IVECO FIDATO,7 мест,,LNPHFPAG9RV720240,2024-01-01,белый,5200000.0,False,В наличии,False,,,,,,,,,,
+Хейхе,Tank300,,CC2030BE21M,LGWFF7A51RJ107682,2024-01-01,черный,5250000.0,False,В пути,False,,,,,,,,,,
+Хейхе,РАФ 4,,,LFMKN5BF7R3619535,2024-01-01,белый,3800000.0,False,В пути,False,,,,,,,,,,
+Благовещенск,ISUZU ,3 т,QL5081TCLZ6A,LWLDAMTG1RL052295,2024-01-01,желтый,5500000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,5 т,QL5080TQZPW,LWLDAANG0SL000285,2024-01-01,зеленый,0.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,ISUZU ,5 т,QL5080TQZPW,LWLDAANG6SL000288,2024-01-01,желтый,0.0,False,В наличии,False,,,,,,,,,,
+Хейхе,ISUZU ,5 т,QL5080TQZPW,,2024-01-01,,0.0,False,В пути,False,,,,,,,,,,
+Благовещенск,LUXUDA,,LZC9407BG,LA9925T21S0LZC062	,2024-01-01,оранжевый,6000000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,LUXUDA,,LZC9407BG,LA9925T23S0LZC063,2024-01-01,оранжевый,6000000.0,False,В наличии,False,,,,,,,,,,
+Благовещенск,LUXUDA,,LZC9407BG,LA9925T25S0LZC064,2024-01-01,оранжевый,6000000.0,False,В наличии,False,,,,,,,,,,
